@@ -1,0 +1,26 @@
+{
+    "name": "tiny-file-share",
+    "version": "1.0.0",
+    "description": "Tiny production-minded file-sharing server (no Express) with AES-256-GCM at-rest encryption",
+    "type": "module",
+    "main": "server.js",
+    "scripts": {
+      "start": "node server.js"
+    },
+    "keywords": [
+      "file",
+      "share",
+      "encryption",
+      "aes-256-gcm",
+      "busboy",
+      "uuid"
+    ],
+    "dependencies": {
+      "busboy": "^1.6.0",
+      "uuid": "^9.0.0"
+    },
+    "engines": {
+      "node": ">=16"
+    }
+  }
+  
